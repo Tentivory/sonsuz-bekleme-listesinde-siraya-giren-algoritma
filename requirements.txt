@@ -1,0 +1,3 @@
+# Aslında hiçbir şey gerekmez.
+# Ama ciddi durması için buradayız.
+# pip install gereksiz-kutuphane
